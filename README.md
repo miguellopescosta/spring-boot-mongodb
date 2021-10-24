@@ -1,3 +1,7 @@
+👋 Hi, I’m @miguellopescosta 👀
+
+I’m interested in ... surfing 🏄 and coding 👨‍💻! 🌱 I’m currently programming with... Java, JavaScript, Spring Boot, Node.JS among many other technologies.
+💞️ I’m looking to collaborate on ... good causes!
 
 # spring-boot-mongodb
 Funny assignment with Spring Boot, Spring Data, Spring Web and Google Guava CacheLoader.
