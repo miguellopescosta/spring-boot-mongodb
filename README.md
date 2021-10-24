@@ -1,3 +1,4 @@
+
 # spring-boot-mongodb
 Funny assignment with Spring Boot, Spring Data, Spring Web and Google Guava CacheLoader.
 
@@ -11,3 +12,4 @@ If you wish to run the project on Intelli J, please, remove the following depend
       <scope>provided</scope>
       </dependency>
       
+
